@@ -1,0 +1,17 @@
+{
+  "name": "photowalaaind",
+  "version": "1.0.0",
+  "description": "Photowalaaind static website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
